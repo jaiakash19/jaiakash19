@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260" role="img" aria-label="Jai Akash banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="0.6" stop-color="#141a3a"/><stop offset="1" stop-color="#2a1245"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <radialGradient id="g1" cx="0.85" cy="0.15" r="0.6"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.45"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.1" cy="0.95" r="0.6"><stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.05"/></pattern>
+  </defs>
+  <rect width="1000" height="260" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="260" rx="18" fill="url(#grid)"/>
+  <rect width="1000" height="260" rx="18" fill="url(#g1)"/>
+  <rect width="1000" height="260" rx="18" fill="url(#g2)"/>
+  <g font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+    <text x="60" y="96" font-size="22" fill="#22d3ee" letter-spacing="4">HELLO, I'M</text>
+    <text x="58" y="160" font-size="68" font-weight="800" fill="url(#ac)">Jai Akash</text>
+    <text x="60" y="204" font-size="22" fill="#cbd5e1">AI &#183; Web &#183; Problem Solving &#8212; building things that ship.</text>
+  </g>
+  <rect x="60" y="222" width="140" height="4" rx="2" fill="url(#ac)">
+    <animate attributeName="width" values="40;240;40" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <g fill="none" stroke="url(#ac)" stroke-width="2" opacity="0.8">
+    <circle cx="850" cy="130" r="70"/><circle cx="850" cy="130" r="46" stroke-dasharray="6 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 850 130" to="360 850 130" dur="14s" repeatCount="indefinite"/></circle>
+    <circle cx="850" cy="130" r="8" fill="#f472b6" stroke="none"/>
+  </g>
+</svg>
